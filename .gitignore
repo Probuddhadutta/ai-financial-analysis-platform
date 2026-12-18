@@ -1,0 +1,35 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# PySpark & temporary logs
+metastore_db/
+derby.log
+spark-warehouse/
+*.log
+
+# Note: data/ is intentionally tracked (~2.4 MB) so the Streamlit dashboard
+# and GitHub Actions tests work out-of-the-box without retraining.
+# Uncomment the line below if you prefer to regenerate data locally:
+# data/
