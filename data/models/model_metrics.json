@@ -1,0 +1,63 @@
+{
+  "gbt_forecaster": {
+    "train": {
+      "rmse": 6.3139,
+      "mae": 4.892,
+      "r2": 0.9965,
+      "mape": 2.6362
+    },
+    "val": {
+      "rmse": 15.5524,
+      "mae": 10.86,
+      "r2": 0.9798,
+      "mape": 5.2952
+    },
+    "test": {
+      "rmse": 16.4033,
+      "mae": 10.6763,
+      "r2": 0.9754,
+      "mape": 4.978
+    },
+    "num_features": 150,
+    "lookback_days": 30,
+    "forecast_days": 7,
+    "hyperparameters": {
+      "maxIter": 100,
+      "maxDepth": 6,
+      "stepSize": 0.1,
+      "subsamplingRate": 0.8
+    }
+  },
+  "investment_classifier": {
+    "accuracy": 0.9247,
+    "precision": 0.9264,
+    "recall": 0.9247,
+    "f1_score": 0.9251,
+    "num_samples": 1660,
+    "num_features": 17,
+    "class_distribution": {
+      "Medium": 1165,
+      "High": 260,
+      "Low": 235
+    },
+    "feature_importances": {
+      "avg_daily_return": 0.1925,
+      "total_return": 0.1865,
+      "price_vs_ma90": 0.1085,
+      "ma7_vs_ma30": 0.0905,
+      "avg_rsi": 0.0801,
+      "avg_sharpe": 0.0652,
+      "return_30d": 0.0643,
+      "price_vs_ma30": 0.0447,
+      "current_rsi": 0.0321,
+      "current_sharpe": 0.0288,
+      "return_90d": 0.0237,
+      "volatility_ratio": 0.0207,
+      "ma30_vs_ma90": 0.0161,
+      "current_volatility": 0.0134,
+      "avg_volatility": 0.012,
+      "return_7d": 0.0116,
+      "rsi_std": 0.0094
+    }
+  }
+}
